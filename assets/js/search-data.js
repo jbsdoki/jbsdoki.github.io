@@ -9,7 +9,14 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-projects",
+  },{id: "nav-blog",
+          title: "blog",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-projects",
           title: "projects",
           description: "Featured personal projects—AI agents for investment research and LSTM-based market modeling.",
           section: "Navigation",
@@ -72,11 +79,6 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/1177_bc/";
-            },},{id: "books-freedom-39-s-forge",
-          title: 'Freedom&amp;#39;s Forge',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/freedoms_forge/";
             },},{id: "books-abundance",
           title: 'Abundance',
           description: "",
@@ -87,6 +89,21 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/a_brief_history_of_intelligence/";
+            },},{id: "books-freedom-39-s-forge",
+          title: 'Freedom&amp;#39;s Forge',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/freedoms_forge/";
+            },},{id: "books-the-power-law",
+          title: 'The Power Law',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_power_law/";
+            },},{id: "books-mobilize",
+          title: 'Mobilize',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/mobilize/";
             },},{id: "news-a-simple-inline-announcement",
           title: 'A simple inline announcement.',
           description: "",
