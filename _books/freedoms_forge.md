@@ -4,12 +4,14 @@ title: Freedom's Forge
 author: Arthur Herman
 cover: assets/img/book_covers/freedoms_forge.jpg
 categories: culture history war
-date: 2026-07-22
+date: 2026-08-25
 started: 2026-08-02
 finished: 2026-08-25
 released: 2013
 status: Finished
 ---
 
-During the Great Depression of the 1930's the conflicts that would combine to create WW2 were brewing. Japan Invaded China, Italy invaded Ethiopia, Germany invaded Czechoslovakia, the Soviet Union invaded FinlandSpain was torn apart in a Civil War between the Fascists and the Communists. During this time the U.S. was recovering from the utter destruction of the economy and struggled to prepare itself for the coming war. Under FDR's administration certain experts in industrial production such as Bill Knudsen, a master of the assembly line who honed his metal working craft as a bicycle manufacturer as a teen in Denmark, and then as a supervisor on the Ford and Chevrolet manufacturing line, was appointed to oversee this program. For the next 6 years he worked tirelessly across the U.S. from the assembly lines of Detroit, to shipyards built from scratch in Richmond, and the manufacture of planes, tanks, guns, and everything else a modern army would need to win. 
-This book focuses on that struggle, and positions the businessmen and manufacturers as the source of U.S. victory in WW2, and the government and unions as a constant source of strife that nearly destroyed the nations ability to build the military that won the war. 
+This book is about the construction of the industrial capacity of the U.S. during WW2. It describes how the men who created the assembly line factories of the early 1900's built the Army that defeated the Axis. 
+During the Great Depression of the 1930's the conflicts that would combine to create WW2 were brewing in Europe and Asia. During this time the U.S. was still recovering from the destruction of the economy and could not prepare itself for the coming war. Under FDR's administration certain experts in industrial production, especially Bill Knudsen, a master of the assembly line who honed his metal working craft as a teenager in a bicycle manufacturer in Denmark, and then as a machinist and eventually supervisor on the Ford and Chevrolet manufacturing lines. FDR appointed Knudsen to oversee the construction of industry to support the U.S. military. For the next 6 years Knudsen worked tirelessly across the U.S. from the assembly lines of Detroit to shipyards built from scratch in Richmond, and the manufacture of planes, tanks, guns, and everything else a modern army would need to win. 
+
+You should read this book to get an idea of how the new military focused tech leaders and companies view themselves (Palmer Luckey from Anduril, Shyam Sankar from Palantir). They aspire to be modern day Bill Knudsens, especially the C-Suite executives that have recently been inducted into the U.S. Military as uniformed advisers. 
